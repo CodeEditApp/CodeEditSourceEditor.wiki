@@ -15,7 +15,7 @@ Option 2: Use the Example Project **(preferred)**
 > [!NOTE]  
 > Note: Please run the tests and check SwiftLint before requesting a review on your pull requests (PRs). Doing this will save both you and the reviewers a lot of time.
 
-## Before you contirbue
+## Before You Contribute
 Of course, you are free to work on any issue you’d like. However, it would be appreciated if you could first ask to be assigned to an issue. If there isn’t an existing issue for your specific concern, please go ahead and create one.
 
 Then, ping one of the maintainers. They can help you with the issue or let you know if it’s not planned or if it should be postponed until a related feature is merged. Whatever the situation, they will assist you and likely save you time.
